@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <!-- 让网页在手机上也能正常显示 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的网页展示作业</title>
+    <style>
+        /* 页面样式：简单美观 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+        body {
+            background-color: #f5f5f5;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+        .info {
+            margin: 15px 0;
+            font-size: 16px;
+        }
+        .content {
+            margin: 25px 0;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 15px auto;
+            border-radius: 5px;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #7f8c8d;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>网页设计展示作业</h1>
+
+        <!-- 基本信息 -->
+        <div class="info">
+            <p><strong>姓名：</strong>XXX</p>
+            <p><strong>班级：</strong>XXX</p>
+            <p><strong>学号：</strong>XXX</p>
+            <p><strong>课程：</strong>网页设计基础</p>
+        </div>
+
+        <hr>
+
+        <!-- 作业内容 -->
+        <div class="content">
+            <h2>一、作业目标</h2>
+            <p>本次作业使用 HTML + CSS 制作一个简单的个人展示网页，学习网页基本结构、文字排版、图片插入和样式美化。</p>
+
+            <h2>二、学习内容</h2>
+            <ul>
+                <li>掌握 HTML 基本标签：标题、段落、列表、图片</li>
+                <li>使用 CSS 进行页面样式设置</li>
+                <li>实现响应式布局，适配电脑和手机</li>
+            </ul>
+
+            <h2>三、作品展示</h2>
+            <p>以下是我的作业展示图片：</p>
+            <!-- 把 src 里的内容换成你的图片路径 -->
+            <img src="demo.jpg" alt="作业展示图">
+        </div>
+
+        <!-- 底部 -->
+        <div class="footer">
+            <p>© 2026 我的网页作业 | 完成时间：2026年4月</p>
+        </div>
+    </div>
+</body>
+</html>
